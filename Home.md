@@ -3,13 +3,7 @@ arduino-plotter
 An Arduino library for easy graphing on host computer via serial communication
 
 _by: Devin Conley_
-
-Contents:
----
-[Features](#features)  
-[Quickstart](#quickstart)  
-[Documentation](#documentation)  
-
+  
 ---
 
 Features:
