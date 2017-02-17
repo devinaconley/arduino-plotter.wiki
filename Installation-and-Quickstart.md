@@ -1,5 +1,5 @@
 
-Quickstart:
+Installation:
 ---
 
 #### Install Plotter library 
@@ -23,6 +23,9 @@ ___or___
 
 Download the source directory from this repository ( ***listener/*** ) and run that with the Processing IDE.
 
+---
+
+Quickstart:
 ---
 
 #### Usage in Arduino code
