@@ -3,7 +3,7 @@ Installation:
 ---
 
 #### Install Plotter library 
-Search for *Plotter* in the Arduino Library Manager.
+Search for ***Plotter*** in the Arduino Library Manager.
 
 ___or___
 
