@@ -3,7 +3,7 @@ Installation:
 ---
 
 #### Install Plotter library 
-Search for "Plotter" in the Arduino Library Manager.
+Search for *Plotter* in the Arduino Library Manager.
 
 ___or___
 
@@ -17,7 +17,7 @@ Download one of the following stand-alone listener options. Keep the folder inta
 - [Windows 64-bit](https://www.dropbox.com/s/0x4xqv375h4j5hh/arduino-plotter-listener-windows64.zip?dl=1)
 - [Linux 32-bit](https://www.dropbox.com/s/u0g1ey96aw14k9z/arduino-plotter-listener-linux32.zip?dl=1)
 - [Linux 64-bit](https://www.dropbox.com/s/lsrpo5edb25sv3a/arduino-plotter-listener-linux64.zip?dl=1)
-- [Mac OS X](https://www.dropbox.com/s/k6ej5jftofotlhk/arduino-plotter-listener-macosx.zip?dl=1) (Due to restrictions added by Gatekeeper, the new code signing feature for Mac, you will need to change your security settings to allow applications from all developers in order for this to option to run on Mac OS X. See issue [#7](/devinaconley/arduino-plotter/issues/7).)
+- [Mac OS X](https://www.dropbox.com/s/k6ej5jftofotlhk/arduino-plotter-listener-macosx.zip?dl=1)
 
 ___or___
 
