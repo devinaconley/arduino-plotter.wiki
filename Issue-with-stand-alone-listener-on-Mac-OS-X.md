@@ -1,6 +1,8 @@
 Issue with stand-alone listener on Mac OS X
 ---
 
+Listener download: [Mac OS X](https://www.dropbox.com/s/k6ej5jftofotlhk/arduino-plotter-listener-macosx.zip?dl=1)
+
 Due to restrictions added by Gatekeeper, the new code signing feature for Mac, any exported and zipped Processing application is flagged as "damaged" and will not run by default on Mac OS X.
 
 There are a few options to work around this:
