@@ -39,6 +39,10 @@ Documentation:
 
 ---
 
+#### void Begin()
+
+*Initialize Plotter. Sets up serial communication and sets initial timestamp*
+
 #### void Plot()
 
 *Send most recent values for all plotted variables to the listener application*
