@@ -34,18 +34,18 @@ Include library
 #include "Plotter.h"
 ```
 
-Declare global variables. Any variable that you want plotted should have global scope. You will also likely want the Plotter object to be accessible globally.
+Declare global variables. Any variable that you want plotted should have global scope. You will also want the Plotter object to be accessible globally.
 ```arduino
 double x;
 
 Plotter p;
 ```
 
-Create the Plotter object and add graphs as desired. When adding graphs, the first argument is a String with the title of the graph and the second argument is an int with the number of points displayed at any given time. These two arguments are followed by a String and your corresponding variable.
+Start the Plotter and add graphs as desired. When adding graphs, the first argument is a String with the title of the graph and the second argument is an int with the number of points displayed at any given time. These two arguments are followed by a String and your corresponding variable.
 ```arduino
 void setup()
 {
-  p = Plotter();
+  p.Begin(); // start plotter
   
   p.AddTimeGraph( "Some title of a graph", 500, "label for x", x );
 }
