@@ -30,19 +30,19 @@ Quickstart:
 
 #### Usage in Arduino code
 Include library
-```arduino
+```c++
 #include "Plotter.h"
 ```
 
 Declare global variables. Any variable that you want plotted should have global scope. You will also want the Plotter object to be accessible globally.
-```arduino
+```c++
 double x;
 
 Plotter p;
 ```
 
 Start the Plotter and add graphs as desired. When adding graphs, the first argument is a String with the title of the graph and the second argument is an int with the number of points displayed at any given time. These two arguments are followed by a String and your corresponding variable.
-```arduino
+```c++
 void setup()
 {
   p.Begin(); // start plotter
@@ -52,7 +52,7 @@ void setup()
 ```
 
 Update variables as you normally would and call plot whenever you are ready. This example simply assigns arbitrary sine data.
-```arduino
+```c++
 void loop()
 {
   x = 10*sin( 2.0*PI*( millis() / 5000.0 ) );
