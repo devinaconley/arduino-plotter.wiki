@@ -12,3 +12,13 @@ There are a few options to work around this:
 
 
 See issue [#7](/devinaconley/arduino-plotter/issues/7)
+
+
+Conflict with other serial communications
+---
+
+This library requires exclusive access to the serial port in order to function properly. Any existing `Serial.println()` statements must be removed.
+
+In a future release, will be adding a debug console in the plotter to provide alternative message printing.
+
+See issue [#11](/devinaconley/arduino-plotter/issues/11)
