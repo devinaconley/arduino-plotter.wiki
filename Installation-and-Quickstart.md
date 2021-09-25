@@ -17,7 +17,7 @@ Download one of the following stand-alone listener options. Keep the folder inta
 - [Windows 64-bit](https://www.dropbox.com/s/0x4xqv375h4j5hh/arduino-plotter-listener-windows64.zip?dl=1)
 - [Linux 32-bit](https://www.dropbox.com/s/u0g1ey96aw14k9z/arduino-plotter-listener-linux32.zip?dl=1)
 - [Linux 64-bit](https://www.dropbox.com/s/lsrpo5edb25sv3a/arduino-plotter-listener-linux64.zip?dl=1)
-- [Mac OS X](https://www.dropbox.com/s/k6ej5jftofotlhk/arduino-plotter-listener-macosx.zip?dl=1) (See page for [Issue with stand-alone listener on Mac OS X](Issue-with-stand-alone-listener-on-Mac-OS-X))
+- [Mac OS X](https://www.dropbox.com/s/k6ej5jftofotlhk/arduino-plotter-listener-macosx.zip?dl=1) (See page for [Issue with stand-alone listener on Mac OS X](https://github.com/devinaconley/arduino-plotter/wiki/Troubleshooting#issue-with-stand-alone-listener-on-mac-os-x))
 
 ___or___
 
